@@ -1,0 +1,110 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Venkat",
+      "email": "venkat@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "Thapan",
+      "email": "thapan@gmail.com"
+    },
+    {
+      "id": 3,
+      "name": "Tri",
+      "email": "tri@gmail.com"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 50000,
+      "stock": 4
+    },
+    {
+      "id": 2,
+      "name": "Phone",
+      "price": 30000,
+      "stock": 2
+    },
+    {
+      "id": 3,
+      "name": "Earbuds",
+      "price": 5000,
+      "stock": 9
+    },
+    {
+      "id": 4,
+      "name": "Mouse",
+      "price": 1000,
+      "stock": 18
+    },
+    {
+      "id": 5,
+      "name": "PowerBank",
+      "price": 4000,
+      "stock": 19
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "products": [
+        {
+          "id": 1,
+          "name": "Laptop",
+          "price": 50000,
+          "stock": 4
+        },
+        {
+          "id": 2,
+          "name": "Phone",
+          "price": 30000,
+          "stock": 2
+        }
+      ],
+      "totalAmount": 80000
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "products": [
+        {
+          "id": 3,
+          "name": "Earbuds",
+          "price": 5000,
+          "stock": 9
+        },
+        {
+          "id": 4,
+          "name": "Mouse",
+          "price": 1000,
+          "stock": 18
+        }
+      ],
+      "totalAmount": 6000
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "products": [
+        {
+          "id": 4,
+          "name": "Mouse",
+          "price": 1000,
+          "stock": 18
+        },
+        {
+          "id": 5,
+          "name": "PowerBank",
+          "price": 4000,
+          "stock": 19
+        }
+      ],
+      "totalAmount": 5000
+    }
+  ]
+}
